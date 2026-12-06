@@ -8,5 +8,5 @@
     "MD024": { "siblings_only": true },
     "MD025": { "front_matter_title": "" }, // frontmatter title is metadata, the H1 is the title,
   },
-  "ignores": ["node_modules/**", "dist/**", ".nx/**", "specs/product/brd.md"],
+  "ignores": ["node_modules/**", "dist/**", "specs/product/brd.md"],
 }

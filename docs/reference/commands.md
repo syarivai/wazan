@@ -15,6 +15,6 @@ category: reference
 | `npm run lint:md`      | markdownlint over every `.md`                                                    |
 | `npm run lint:md:fix`  | Same, auto-fix                                                                   |
 | `npm run check:budget` | Fails if `AGENTS.md`, `CLAUDE.md` or an agent file exceeds its size budget       |
-| `npm run graph`        | Nx dependency graph (empty until the first project)                              |
 
-Planned once `apps/` exist: `nx affected -t typecheck lint test:quick`, `nx dev web`, `nx dev api`.
+Planned once `apps/` exist: `npm run -ws --if-present typecheck|lint|test` via npm workspaces. A task runner
+(Turborepo, Nx, wireit) is added when the trigger in `plans/ideas.md` is hit, not before.

@@ -10,8 +10,8 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
       - uses: actions/setup-node@v4
-        with: { node-version: 24, cache: npm }
+        with: { node-version: 26, cache: npm }
       - run: npm ci
       - run: npm run check
-      # Added when the first app exists:
+      # Added when the first app exists (task runner TBD — see plans/ideas.md):
       # - run: npx nx affected -t typecheck lint test:quick

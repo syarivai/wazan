@@ -9,11 +9,11 @@
     "libs/*"
   ],
   "volta": {
-    "node": "24.16.0",
-    "npm": "11.10.1"
+    "node": "26.14.0",
+    "npm": "12.2.3"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=26"
   },
   "scripts": {
     "prepare": "husky",
@@ -22,8 +22,7 @@
     "format:check": "prettier --check .",
     "lint:md": "markdownlint-cli2 \"**/*.md\"",
     "lint:md:fix": "markdownlint-cli2 --fix \"**/*.md\"",
-    "check:budget": "bash scripts/check-instruction-budget.sh",
-    "graph": "nx graph"
+    "check:budget": "bash scripts/check-instruction-budget.sh"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
@@ -31,7 +30,6 @@
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
     "markdownlint-cli2": "0.24.2",
-    "nx": "24.1.1",
     "prettier": "3.10.2",
     "typescript": "6.0.3"
   },

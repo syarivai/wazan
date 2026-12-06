@@ -33,7 +33,7 @@ from-scratch engineering exercise: the author builds and runs the whole thing, i
    The security baseline (BRD BR-22) is a gate before a second user:
    [How-to: Security checklist](./docs/how-to/security-checklist.md).
 7. **`npm run check` passes before every push. Never `--no-verify`.** Prettier, markdownlint, instruction-size
-   budget; `nx affected -t typecheck lint test:quick` once apps exist.
+   budget; per-workspace `typecheck`, `lint`, `test` once apps exist (task runner decided then — see `plans/ideas.md`).
 8. **Conventional Commits with a scope** from `commitlint.config.js` (`web`, `api`, `mobile`, `core`, `content`,
    `infra`, `docs`, `specs`, `plans`, `ci`, `repo`, `agents`). Trunk-based: small commits to `main`.
 9. **Instruction files stay small.** `AGENTS.md` ≤ 24 KB, `CLAUDE.md` ≤ 6 KB, any agent file ≤ 4 KB
@@ -47,7 +47,7 @@ from-scratch engineering exercise: the author builds and runs the whole thing, i
 | ----------------------- | ----------------------------------------------------------------------------------- |
 | `apps/web`              | PWA — the first studyable build lives here                                          |
 | `apps/api`              | Node API                                                                            |
-| `apps/mobile`           | Expo app (later; inside Nx from day one)                                            |
+| `apps/mobile`           | Expo app (later; inside the same workspace and Node version from day one)           |
 | `libs/core`             | FSRS scheduling, data model, review logic — shared, no UI, no I/O                   |
 | `libs/content-pipeline` | wordfreq → CAMeL → Wiktionary → TTS; produces the deck as data                      |
 | `specs/`                | WHAT the system does: `product/` (BRD, PRD, personas), `behavior/` (Gherkin)        |

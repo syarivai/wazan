@@ -21,7 +21,7 @@ TypeScript and Java; Java/Spring Boot is what he uses at work, so a Java backend
 | +                                                                                                     | −                                                                     |
 | ----------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
 | `libs/core` runs unchanged in web, API and mobile — one implementation of the scheduler and the rules | Less practice in the language used at work                            |
-| One toolchain, one test runner, one lint config; Nx handles it natively                               | Node backend conventions are less opinionated; more decisions to make |
+| One toolchain, one test runner, one lint config                                                       | Node backend conventions are less opinionated; more decisions to make |
 | Offline review in the PWA needs the scheduler in the browser anyway                                   |                                                                       |
 
 ### B. Java / Spring Boot backend, TypeScript clients

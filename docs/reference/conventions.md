@@ -9,7 +9,7 @@ category: reference
 ## Repository layout
 
 - `apps/<name>` is a deployable; `libs/<name>` is shared code with no entry point. Project names are short nouns
-  without prefixes (`web`, `api`, `mobile`, `core`); Nx project names match the folder.
+  without prefixes (`web`, `api`, `mobile`, `core`); Package names are `@wazan/<folder>`.
 - One `docs/` tree at the root. Apps have a `README.md` (what it is, how to run it) and nothing else in prose.
 - No new top-level folder without an ADR.
 
