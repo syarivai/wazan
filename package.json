@@ -1,0 +1,45 @@
+{
+  "name": "wazan",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Wazan \u2014 a spaced-retrieval platform for Modern Standard Arabic vocabulary, built from scratch as an engineering exercise",
+  "license": "MIT",
+  "workspaces": [
+    "apps/*",
+    "libs/*"
+  ],
+  "volta": {
+    "node": "24.16.0",
+    "npm": "11.10.1"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "prepare": "husky",
+    "check": "npm run format:check && npm run lint:md && npm run check:budget",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint:md": "markdownlint-cli2 \"**/*.md\"",
+    "lint:md:fix": "markdownlint-cli2 --fix \"**/*.md\"",
+    "check:budget": "bash scripts/check-instruction-budget.sh",
+    "graph": "nx graph"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "husky": "9.1.7",
+    "lint-staged": "17.6.3",
+    "markdownlint-cli2": "0.24.2",
+    "nx": "24.1.1",
+    "prettier": "3.10.2",
+    "typescript": "6.0.3"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,mjs,cjs,json,yml,yaml,css}": "prettier --write",
+    "*.md": [
+      "prettier --write",
+      "markdownlint-cli2 --fix"
+    ]
+  }
+}

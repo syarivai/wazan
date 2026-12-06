@@ -1,0 +1,12 @@
+{
+  // Markdown quality gate. Prettier owns formatting; markdownlint owns structure.
+  "config": {
+    "default": true,
+    "MD013": false, // line length — prettier proseWrap preserve
+    "MD033": { "allowed_elements": ["br", "details", "summary", "img", "p", "sub", "sup"] },
+    "MD041": false, // first line heading — frontmatter files
+    "MD024": { "siblings_only": true },
+    "MD025": { "front_matter_title": "" }, // frontmatter title is metadata, the H1 is the title,
+  },
+  "ignores": ["node_modules/**", "dist/**", ".nx/**", "specs/product/brd.md"],
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.nx/cache
+.nx/workspace-data
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log
+# AI harness: keep agents/skills/settings, ignore per-user state
+.claude/settings.local.json
+.claude/worktrees/
