@@ -42,10 +42,12 @@ quadrant by the reader's need. Every page carries frontmatter (`title`, `descrip
 - [Conventions](./reference/conventions.md) — naming, placement, commits, the rules as a checklist.
 - [Commands](./reference/commands.md) — every script and what it does.
 - [Content sources](./reference/content-sources.md) — each open source feeding the deck and its licence.
+- [Glossary](./reference/glossary.md) — every uncommon term, from FSRS to tashkīl to systemd.
 
 ### Explanation (understanding-oriented)
 
 - [Architecture decision records](./explanation/adr/README.md)
+- [Reverse proxy: nginx vs Caddy](./explanation/reverse-proxy-nginx-vs-caddy.md) — what the proxy does and why nginx for M1.
 
 ## What does not go here
 

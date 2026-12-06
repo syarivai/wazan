@@ -10,7 +10,7 @@ Wazan (وَزْن, _pattern_) is a spaced-retrieval platform for Modern Standard
 root-annotated, fully vowelised cards scheduled by FSRS, with a forgiving streak on top. It is also a deliberate
 from-scratch engineering exercise: the author builds and runs the whole thing, including the server.
 
-- Requirements: [`specs/product/brd.md`](./specs/product/brd.md) · PRD: `specs/product/prd.md` (next)
+- Requirements: [`specs/product/brd.md`](./specs/product/brd.md) · PRD: [`specs/product/prd.md`](./specs/product/prd.md)
 - Decisions: [`docs/explanation/adr/`](./docs/explanation/adr/README.md)
 - Stack: TypeScript end to end (ADR-0002). Web PWA, Node API, Expo mobile later; `libs/core` holds the scheduler
   and data model shared by all three.
