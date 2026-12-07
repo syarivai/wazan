@@ -29,9 +29,10 @@ from-scratch engineering exercise: the author builds and runs the whole thing, i
 5. **Content cards are complete or not published.** Full tashkīl, root, pattern, example sentence, audio, both
    glosses, part of speech, frequency rank, and the licence of each field's source
    ([Reference: Content sources](./docs/reference/content-sources.md)).
-6. **Secrets never enter the repo.** `.env` is gitignored; every variable is documented in `.env.example`.
-   The security baseline (BRD BR-22) is a gate before a second user:
-   [How-to: Security checklist](./docs/how-to/security-checklist.md).
+6. **Security is defence in depth: every layer, 1 to 7.** Nothing relies on one control. Layers 1–2 are the
+   provider's; 3–7 (network, transport, session, application) are ours and each has its own checklist section.
+   Secrets never enter the repo: `.env` is gitignored; every variable is documented in `.env.example`. The
+   baseline (BRD BR-22) is a gate before a second user: [How-to: Security checklist](./docs/how-to/security-checklist.md).
 7. **`npm run check` passes before every push. Never `--no-verify`.** Prettier, markdownlint, instruction-size
    budget; per-workspace `typecheck`, `lint`, `test` once apps exist (task runner decided then — see `plans/ideas.md`).
 8. **Conventional Commits with a scope** from `commitlint.config.js` (`web`, `api`, `mobile`, `core`, `content`,

@@ -10,7 +10,25 @@ Requirement [BR-22](../../specs/product/brd.md) in the BRD. Every item is verifi
 output; tick it only after performing that action on the live server. Re-run the whole list before each release
 that touches auth, storage or infrastructure.
 
-## Transport and host
+## Every layer, 1 to 7
+
+The rule is defence in depth: no single control is trusted, and every OSI layer has an owner and at least one
+verified control. The sections below are grouped by layer.
+
+| Layer          | Owner    | Control in Wazan                                                                 | Section              |
+| -------------- | -------- | -------------------------------------------------------------------------------- | -------------------- |
+| 1 Physical     | provider | Rented VPS in a provider data centre; nothing to do but choose a reputable one   | —                    |
+| 2 Data link    | provider | Provider's virtual switch; tenant isolation is theirs                            | —                    |
+| 3 Network      | us       | Host firewall (only 22/80/443), database bound to localhost, provider firewall   | Transport and host   |
+| 4 Transport    | us       | TLS 1.2+ only, HSTS, SSH key-only, fail2ban                                      | Transport and host   |
+| 5 Session      | us       | Server-side sessions, HttpOnly/Secure/SameSite cookies, logout invalidates       | Application          |
+| 6 Presentation | us       | Strict JSON schemas at the API boundary, NFC-normalised input, no HTML injection | Application          |
+| 7 Application  | us       | Argon2id, rate limits, ASVS L1, security headers, audit log, dependency checks   | Application; Secrets |
+
+Layers 1–2 are bought, not built (BRD Section 9); the checklist records that choice rather than pretending to
+verify it.
+
+## Transport and host (layers 3–4)
 
 - [ ] TLS on every endpoint; HTTP redirects to HTTPS; certificate auto-renews (`curl -I http://…` → 301;
       `openssl s_client` shows a valid chain).
@@ -18,7 +36,7 @@ that touches auth, storage or infrastructure.
 - [ ] Firewall allows only 22, 80, 443; database port not reachable from outside.
 - [ ] OS unattended security updates enabled; a dated log of the last manual patch.
 
-## Application
+## Application (layers 5–7)
 
 - [ ] Passwords hashed with Argon2id (or bcrypt, cost ≥ 12); never logged.
 - [ ] Sessions or tokens: HttpOnly + Secure + SameSite cookies, or short-lived tokens with rotation; logout
