@@ -25,8 +25,13 @@ that touches auth, storage or infrastructure.
       invalidates server-side.
 - [ ] Rate limit on sign-in, sign-up and password reset; verified by hitting the limit.
 - [ ] Input validated at the API boundary; parameterised queries only.
-- [ ] Reviewed against the [OWASP Top 10](https://owasp.org/www-project-top-ten/) with one line of evidence per
-      item.
+- [ ] Every [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) **Level 1**
+      requirement that applies is met, with one line of evidence each; the [OWASP Cheat Sheet
+      Series](https://cheatsheetseries.owasp.org/) (Password Storage, Session Management, Authentication) is the
+      implementation guide. The [Top 10](https://owasp.org/www-project-top-ten/) is reading, not a checklist.
+- [ ] Error responses never leak stack traces, SQL or file paths (verified by forcing a 500).
+- [ ] Security headers set at the proxy: HSTS, Content-Security-Policy, X-Content-Type-Options, Referrer-Policy
+      (verified with `curl -I` against the live domain).
 - [ ] Audit log of auth events (sign-in, failed sign-in, password change) with timestamps.
 
 ## Secrets and data

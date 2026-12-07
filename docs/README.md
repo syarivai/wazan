@@ -47,6 +47,7 @@ quadrant by the reader's need. Every page carries frontmatter (`title`, `descrip
 ### Explanation (understanding-oriented)
 
 - [Architecture decision records](./explanation/adr/README.md)
+- [Why Wazan exists](./explanation/why-wazan.md) — the learning problem and the engineering exercise, and the decisions they explain.
 - [Reverse proxy: nginx vs Caddy](./explanation/reverse-proxy-nginx-vs-caddy.md) — what the proxy does and why nginx for M1.
 
 ## What does not go here

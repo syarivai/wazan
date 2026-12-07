@@ -4,10 +4,10 @@
 root-annotated, fully vowelised cards scheduled by [FSRS](https://github.com/open-spaced-repetition/fsrs4anki/wiki),
 with a forgiving streak and a daily quest on top. Indonesian and English interface and glosses.
 
-It exists for two reasons. The author's Duolingo course introduced new words faster than old ones stuck, and no
-existing tool combined real spaced retrieval with an Arabic-aware data model (roots, patterns, tashkīl) and a
-motivation layer designed from the evidence rather than from habit. And the author wanted to build and run an
-application end to end — code, server, deploys, security — with a real daily workload to prove it.
+It exists because the author's Duolingo course introduced new words faster than old ones stuck, and no existing
+tool combined real spaced retrieval with an Arabic-aware data model (roots, patterns, tashkīl) and a motivation
+layer designed from the evidence rather than from habit. The name is the Arabic word for the morphological
+pattern that, combined with a root, forms a word — the thing the app teaches you to see.
 
 > **Status: pre-build.** The requirements document is written ([`specs/product/brd.md`](./specs/product/brd.md));
 > the PRD and the first studyable build are next. Nothing here claims to work yet.
